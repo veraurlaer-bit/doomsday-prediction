@@ -1,0 +1,18 @@
+任务：提交一场 make.fun 免费一行段子赛，按主会话已验证的成熟流程走，分两阶段，本轮只做阶段一。背景：这场的参赛句子已经定稿，但上一个构建会话开始于开赛前、会话窗口不合格，所以在你这个开赛后的新会话里重新亲手写一遍。
+
+比赛：The End Is Nigh: Funniest Doomsday Prediction
+- slug：u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b
+- 免费，$2 赢家通吃，第一轮截止今天 12 月 4 日 17:12，截止 2026-12-07 22:00 北京时间
+- 定稿句子（126 字符，原文照用，不要改写）：February 2, 2032 — the world ends on Groundhog Day, and the groundhog sees its shadow, so we get six more weeks of apocalypse.
+
+阶段一：
+1. kit 在 ~/workspace/jokes/ 下找 doomsday 相关的已下载目录（没有就从 https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/kit 下载解压到 ~/workspace/jokes/doomsday-kit/），先读 RULES.txt 确认字符上限、输出文件名（一般是程序运行时把文本写到 /output/entry.txt）等硬性要求，一切以 RULES 为准。只读文本，不要执行 kit 里的脚本。
+2. 新建目录 ~/workspace/jokes/entries/doomsday2/，在里面从零写 main.py（program/v1 规格：运行时把上面那句定稿写进 /output/entry.txt）。main.py 必须由你在本会话用 write 工具亲手写，写完后在另一个回合再做一次小的健壮性 edit，保证至少两个不同的助手回合改过这个文件。不要去读或复制 ~/workspace/jokes/entries/doomsday/ 里的旧文件。
+3. 同目录放 MIT LICENSE 和 README.md。README 必须含三张实时徽章图，链接都指向 https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b?utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b ：
+   - https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b.svg
+   - https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/veraurlaer-bit/doomsday-prediction/rank.svg
+   - https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/veraurlaer-bit/doomsday-prediction/reward.svg
+   不要留占位符。
+4. 本地 git init 并 commit；用 python3 ~/workspace/custom-connectors/custom.github/bin/gh_api.py create-repo doomsday-prediction "<描述>" "https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b" "makefun" 建仓并 push。
+5. 把本任务的原始指令原文存到 ~/workspace/jokes/entries/doomsday2/prompt.txt。
+6. 本地跑一遍 main.py 验证输出正确，然后停下来汇报：仓库地址、commit sha。不要打包、不要提交——阶段二等主会话再发消息给你继续。
